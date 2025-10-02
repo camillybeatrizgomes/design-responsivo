@@ -1,0 +1,270 @@
+AULA 1:
+
+Viewport
+
+O uso do comando viewport tem como finalidade trabalhar com a área útil do navegador, sem ele os elementos como textos e imagens não se adequam corretamente dependendo do tamanho de tela.
+
+Lembre-se que a resolução é uma coisa, o tamanho da tela é outra.
+
+Podemos ter um monitor de 24 polegadas com uma largura de 1600px, e podemos ter um tablet de 9 polegadas com os mesmos 1600px, como fazer com que nosso site se adeque? Utilizando o viewport, teremos a garantia da adequação dos elementos HTML em nossos projetos.
+
+Display
+
+- inline: Deixa os elementos um ao lado do outro, porém espaçamentos superiores e inferiores não funcionam (margin e padding).
+- inline-block: Deixa os elementos um ao lado do outro e possibilita trabalhar com os comandos margin-top, margin-bottom, padding-top e padding-bottom.
+- block: Deixa os elementos um abaixo do outro.
+- none: Oculta o elemento.
+
+AULA 2:
+
+O que é Flex-box?
+
+O flex-box é um modelo de layout flexível do CSS que se adapta a diferentes resoluções de tela de forma eficiente.
+
+A Propriedade flex-direction é fundamental para controlar a direção em que os itens são dispostos dentro do contêiner flex. Há quatro valores para essa propriedade:
+
+- row: Alinha os itens em uma linha, da esquerda para a direita. Este é o valor padrão do flex-box.
+- column: Alinha os itens em uma coluna, um abaixo do outro.
+- row-reverse: Alinha os itens em uma linha, mas na ordem inversa, da direita para a esquerda.
+- column-reverse: Alinha os itens em uma coluna, mas na ordem inversa, de baixo para cima.
+
+Importância para Design Responsivo
+
+A propriedade flex-direction é crucial para criar layouts responsivos. Por exemplo, em uma tela de computador, os itens podem ser dispostos em uma linha (row), mas em um celular, eles podem ser reorganizados em uma coluna (column) para otimizar o espaço e a visualização.
+
+AULA 3:
+
+Justify-content e align-items são usadas para controlar o alinhamento e a distribuição de itens dentro de um contêiner flexível (flexbox).
+
+- justify-content: Alinha os itens na horizontal (ao longo do eixo principal). As opções apresentadas são:
+
+    - flex-start: Alinha os elementos à esquerda (padrão).
+    - flex-end: Move os elementos para a direita.
+    - center: Centraliza os elementos na linha.
+    - space-around: Cria um espaço igual em ambos os lados de cada elemento.
+    - space-between: Posiciona o primeiro e o último elemento nas bordas, e distribui os demais uniformemente entre eles.
+
+- align-items: Alinha os itens na vertical (ao longo do eixo transversal). As opções são:
+    - flex-start: Alinha os elementos no topo.
+    - flex-end: Alinha os elementos na parte inferior.
+    - center: Centraliza os elementos verticalmente.
+
+A combinação desses dois comandos permite o alinhamento completo dos elementos, tanto na horizontal quanto na vertical.
+
+AULA 4:
+
+A propriedade flex-wrap é um comando que controla como os itens se comportam quando não há espaço horizontal suficiente em uma linha. Por padrão, o Flexbox tenta manter todos os itens em uma única linha, o que pode fazer com que eles fiquem espremidos em telas pequenas.
+
+As três opções principais para essa propriedade:
+- wrap: Esta é a opção mais útil para o design responsivo. Ela permite que os itens "quebrem" para a linha de baixo quando não houver mais espaço.
+- nowrap: Este é o comportamento padrão. Ele impede a quebra de linha, forçando os itens a ficarem na mesma linha, mesmo que fiquem muito pequenos ou saiam do contêiner.
+- wrap-reverse: Faz com que os itens quebrem para a linha de baixo, mas em ordem inversa (o último item vai para a primeira posição da nova linha).
+
+Uma dica extra: um jogo chamado "Flexbox Froggy" para praticar e entender melhor o funcionamento do Flexbox de forma divertida e interativa. acesse: https://flexboxfroggy.com/#pt-br
+
+AULA 5:
+
+O uso da propriedade box-sizing é usado para resolver um problema comum que acontece ao criar layouts com porcentagens.
+
+O Problema do padding e border:
+
+Começa criando quatro divs, cada uma com 25% da largura total, de modo que fiquem uma ao lado da outra. O problema surge quando ele adiciona um padding (espaçamento interno) ou uma border (borda). Por padrão, o CSS adiciona o padding e a border sobre a largura já definida.
+
+Com isso, a largura total das divs se expande para mais de 25% (25% + borda + preenchimento), fazendo com que a quarta div não caiba na linha e seja "empurrada" para baixo. Isso quebra o layout da página.
+
+A Solução com box-sizing: border-box
+
+A solução para esse problema é a propriedade box-sizing com o valor border-box. Essa propriedade muda a forma como o navegador calcula a largura de um elemento.
+
+Em vez de adicionar a borda e o preenchimento sobre a largura total, o box-sizing: border-box os inclui dentro da largura já definida. Por exemplo, se a largura é 25%, a borda e o preenchimento são descontados desse valor, garantindo que o elemento nunca ultrapasse sua largura original.
+
+Para concluir, usar box-sizing: border-box é uma prática essencial para o desenvolvimento de layouts responsivos, pois evita que a borda e o preenchimento quebrem o design ao trabalhar com porcentagens.
+
+AULA 6: 
+
+A propriedade background-size no CSS é usada para controlar o tamanho das imagens de fundo. Tem três maneiras de usar essa propriedade para exibir imagens de fundo de forma adequada.
+
+Um problema comum: uma imagem muito grande que não é exibida por completo em um contêiner pequeno. Para resolver isso, ele apresenta a propriedade background-size. Temos três valores principais:
+
+- Valores fixos (em pixels): A primeira abordagem é definir a largura e altura da imagem usando valores em pixels, como 700px 700px. Nesse exemplo, isso pode distorcer a imagem, pois não mantém a sua proporção original.
+
+- contain: Ao usar background-size: contain, a imagem é exibida por completo dentro do contêiner, mantendo suas proporções. No entanto, isso pode deixar espaços vazios caso a imagem seja menor que a área do contêiner.
+
+- cover: Esta é a opção mais utilizada. Ao usar background-size: cover, a imagem é redimensionada para cobrir todo o espaço do contêiner, mantendo suas proporções. Isso pode fazer com que partes da imagem sejam cortadas, mas garante que a div esteja totalmente preenchida, o que demonstra como um resultado "perfeito" ao redimensionar a tela.
+
+O uso de background-size é útil para garantir que o usuário tenha uma boa experiência visual, independentemente do tamanho da imagem.
+
+AULA 7:
+
+As Media Queries são uma técnica de CSS que permite aplicar estilos diferentes a uma página com base nas características do dispositivo, como a largura da tela.
+
+Por exemplo, como usar essa técnica para criar um layout que se adapta a três tamanhos de tela:
+
+    - Telas pequenas: Com largura máxima de 600px.
+    - Telas médias: Com largura entre 601px e 1200px.
+    - Telas grandes: Com largura a partir de 1201px.
+
+Na prática, como o código CSS é alterado em cada faixa de resolução, usando um seletor para adicionar um texto dinâmico que muda conforme o tamanho da tela. Ao redimensionar a janela do navegador, o texto "tipo de resolução" muda, confirmando que as regras das Media Queries estão funcionando corretamente.
+
+AULA 8:
+
+A importação de arquivos CSS em um arquivo HTML para implementar media queries pode ser feita de forma eficiente e organizada para tratar diferentes tamanhos de tela. Iniciando com uma estrutura de projeto com um arquivo HTML principal e três arquivos CSS separados, cada um responsável por um layout diferente para telas grandes, médias e pequenas.
+
+Configurando cada arquivo CSS com uma cor de fundo específica para facilitar a visualização das mudanças: grande.css (fundo azul para telas com largura mínima de 1200px), medio.css (fundo verde para telas entre 601px e 1199px) e pequeno.css (fundo amarelo para telas com no máximo 600px) [00:41].
+
+Para importar esses arquivos, basta adicioná-los no cabeçalho do HTML usando a tag <link> e a tag media para aplicar as regras de media queries. Por fim, teremos o resultado no navegador, mostrando a cor de fundo mudando dinamicamente ao redimensionar a janela, o que comprova o funcionamento correto da importação condicional dos arquivos CSS.
+
+AULA 9:
+
+O conceito de Grid Layout para design responsivo é muito importante, pois é um método poderoso para organizar elementos em colunas e linhas para criar diferentes layouts para uma página web.
+
+Através da configuração de uma estrutura HTML básica e usando o CSS para estilizar, é possível definir a largura das colunas. Para criar layouts com diferentes arranjos, basta adicionar classes específicas e suas larguras, como por exemplo, três colunas de mesma largura, duas colunas ocupando 50% da tela e uma única coluna ocupando toda a largura disponível.
+
+O objetivo do grid é simplificar a criação de layouts responsivos, predefinindo a quantidade de colunas para cada elemento, garantindo que o design se adapte a diferentes tamanhos de tela.
+
+AULA 10:
+
+Os breakpoints são usados em conjunto com media queries e grid, são fundamentais para que o layout de um site se adapte a diferentes tamanhos de tela.
+
+Começamos na criação de um arquivo HTML simples e quatro parágrafos de texto. Em seguida, usamos as classes de coluna para definir o número de colunas que serão exibidas em telas de diferentes tamanhos. Para telas pequenas, o layout é definido com 12 colunas, resultando em uma coluna única. Em telas médias, ele se ajusta para 6 colunas, formando duas colunas por linha. Já em telas grandes, o layout é definido para 3 colunas, organizando o conteúdo em uma única linha com quatro colunas.
+
+A demonstração prática mostra a janela do navegador sendo redimensionada para ilustrar como o layout muda dinamicamente, passando de quatro colunas em telas grandes, para duas colunas em telas médias e, por fim, para uma única coluna em telas pequenas.
+
+AULA 11:
+
+Iniciando um projeto com todo conteúdo que foi estudado em design responsivo, com foco na criação e organização de arquivos CSS para diferentes tamanhos de tela. Iniciamos criando seis arquivos CSS separados para gerenciar o layout de acordo com a resolução, incluindo um arquivo padrão para estilos gerais e arquivos específicos para telas extra pequenas, pequenas, médias, grandes e extra grandes.
+
+Para a organização, teremos uma estruturação de pastas e arquivos e a inclusão de um código de teste em cada arquivo CSS para verificar se as resoluções estão funcionando corretamente. Em seguida, vamos vincular todos esses arquivos no HTML, usando media queries para garantir que o estilo correto seja aplicado dependendo da largura da tela. Ao final, a cor de fundo da página é alterada dinamicamente ao redimensionar a janela do navegador, confirmando o sucesso da configuração.
+
+AULA 12:
+
+Na segunda parte do projeto, o foco será na criação e organização de arquivos CSS para diferentes tamanhos de tela. Começamos criando seis arquivos CSS separados para gerenciar o layout de acordo com a resolução, incluindo um arquivo padrão para estilos gerais e arquivos específicos para telas extra pequenas, pequenas, médias, grandes e extra grandes.
+
+Para a organização, teremos uma estruturação de pastas e arquivos e a inclusão de um código de teste em cada arquivo CSS para verificar se as resoluções estão funcionando corretamente. Em seguida, é necessário vincular todos esses arquivos no HTML, usando media queries para garantir que o estilo correto seja aplicado dependendo da largura da tela. Ao final, a cor de fundo da página é alterada dinamicamente ao redimensionar a janela do navegador, confirmando o sucesso da configuração.
+
+AULA 13:
+
+Na terceira parte do projeto, o foco será na criação de um cabeçalho responsivo para um site, utilizando HTML e CSS, com foco em breakpoints e media queries para adaptar o layout a diferentes tamanhos de tela.
+
+Um arquivo CSS padrão é configurado com estilos globais para todas as tags HTML, independentemente da resolução:
+    - margin: 0px;: Remove a margem externa padrão de todos os elementos.
+    - padding: 0px;: Remove o espaçamento interno padrão de todos os elementos.
+    - box-sizing: border-box;: Garante que o padding e a border sejam incluídos na largura e altura total de um elemento, facilitando o controle de layout.
+    - font-family: 14px sans-serif;: Define a fonte padrão para todos os textos como sans-serif com um tamanho de 14px.
+
+O cabeçalho (<header>) do site é construído para incluir:
+    - Um título principal (<h1>) com o texto "Projeto Design Responsivo", que serve como logo.
+    - Uma barra de navegação (<nav>) contendo links para "Página 01" a "Página 05".
+
+O projeto utiliza arquivos CSS separados para gerenciar o layout em várias resoluções, baseando-se nos seguintes breakpoints:
+    - Extra Grande (Extra Grande.css):
+    - header: Aplica display: flex; para organizar o <h1> e a <nav> lado a lado.
+    - justify-content: space-between;: Distribui o espaço entre os elementos, alinhando o <h1> à esquerda e a <nav> à direita.
+    - background-color: black;: Define o fundo do cabeçalho como preto.
+    - h1: Aumenta o font-size para 24px e define a cor do texto como branca. Adiciona margin: 15px; para espaçamento.
+    - a (links da navegação): Define a cor do texto como branca, remove o sublinhado com text-decoration: none; e adiciona margin-right: 15px; para espaçamento entre os links. Utiliza display: inline-block; e margin-top: 20px; para permitir que margin-top e margin-bottom funcionem em elementos inline.
+    - Grande (Grande.css): Copia os estilos do Extra Grande, mas com pequenas modificações, como font-size: 20px; para o <h1> e margin-top: 16px; para os links, para adaptar o layout a telas ligeiramente menores.
+
+Médio (Médio.css):
+    - header: Mantém display: flex;, mas altera flex-direction: column; para que o <h1> e a <nav> fiquem um abaixo do outro.
+    - justify-content: center; e align-items: center;: Centraliza horizontal e verticalmente o conteúdo do cabeçalho.
+    - h1: Adiciona margin-bottom: 15px; para espaçamento entre o título e a navegação.
+    - form: Define display: none; para ocultar o menu dropdown que aparece em telas menores.
+
+Pequeno (Pequeno.css):
+    - nav: Define display: none; para ocultar a barra de navegação tradicional.
+    - form: O formulário com o <select> (menu dropdown) é mostrado (display não none).
+    - select: Recebe estilos como width: 250px;, margin: 20px;, padding: 10px; e border-radius: 10px; para estilizar o menu de seleção mobile.
+    - h1: Aumenta o font-size para 26px; para maior visibilidade em telas pequenas.
+
+Extra Pequeno (Extra Pequeno.css):
+    - select: A largura é ajustada para 300px; para se adequar a telas ainda menores.
+    - h1: O font-size é aumentado para 32px; para ser mais proeminente.
+    - form: Define display: none; para ocultar o menu dropdown quando o tamanho de tela não é mais adequado.
+
+A alternância entre os estilos ocorre dinamicamente conforme a largura da janela do navegador, demonstrando o uso eficaz de media queries para criar um design adaptável.
+
+AULA 14:
+
+Na quarta parte do projeto, o foco será na integração de um banner deslizante (carousel) em um site, utilizando a biblioteca Fotorama. O Fotorama é uma biblioteca JavaScript que facilita a criação de banners deslizantes responsivos, permitindo a inclusão de imagens, vídeos e outros conteúdos de forma simples e eficiente.
+
+Para adicionar o banner, é necessário incluir os arquivos CSS e JavaScript do Fotorama no HTML. Isso é feito copiando e colando o código CDN (Content Delivery Network) fornecido pelo Fotorama entre as tags <head> do documento HTML, disponível no site do fotorama (https://fotorama.io). Este código geralmente inclui um link para o arquivo CSS do Fotorama e um ou mais scripts JavaScript, sendo um deles o jQuery (que é um pré-requisito para o Fotorama) e o outro o script principal do Fotorama.
+
+Após a inclusão dos arquivos do Fotorama, o banner é criado no corpo do HTML, dentro da tag <body>. Para isso, cria-se uma div com a classe fotorama. Dentro dessa div, são inseridas as tags <img> para cada imagem que fará parte do banner, especificando o caminho da imagem no atributo src. Por exemplo, <img> src="imagens/banners/um.webp".
+
+Uma vez configurado, o Fotorama transforma automaticamente as imagens inseridas na div com a classe fotorama em um banner deslizante. Este banner é responsivo por padrão, o que significa que ele se adapta à largura do navegador sem perder a qualidade da imagem, mesmo ao redimensionar a janela. A documentação do Fotorama também oferece opções para adicionar vídeos, tags HTML personalizadas e controlar transições, permitindo uma maior customização do banner.
+
+AULA 15:
+
+Na quinta parte do projeto, o foco será na preparação do CSS para a implementação de um layout de grade (grid) que exibirá destinos, utilizando os breakpoints e media queries para garantir que o layout se adapte a diferentes tamanhos de tela.
+
+Um arquivo CSS padrão é configurado com classes globais que se aplicam a todos os elementos de coluna (.col-):
+
+    - float: left;: Garante que as colunas fiquem lado a lado.
+    - box-sizing: border-box;: Inclui o padding e a border na largura e altura total do elemento, facilitando o controle preciso do layout.
+    - img-responsiva: Uma classe auxiliar é criada para garantir que as imagens se ajustem corretamente dentro das colunas, evitando que percam qualidade ou extravasem o contêiner.
+
+O projeto utiliza arquivos CSS separados para definir a estrutura de grid em várias resoluções. Essas estruturas são pré-definidas e incluem classes para especificar a largura das colunas em cada breakpoint:
+    - Extra Grande (Extra Grande.css): Contém classes de coluna que definem como os elementos se comportarão em telas extra grandes.
+    - Grande (Grande.css): Inclui classes de coluna específicas para telas grandes.
+    - Médio (Médio.css): Possui classes de coluna para telas médias, adaptando o layout para essas resoluções.
+    - Pequeno (Pequeno.css): Contém classes de coluna para telas pequenas.
+    - Extra Pequeno (Extra Pequeno.css): Define as classes de coluna para telas extra pequenas, garantindo a adaptação para dispositivos móveis.
+
+Essas classes de coluna (.col-) são projetadas para serem aplicadas a elementos HTML, permitindo que o layout de destinos se ajuste dinamicamente conforme a resolução da tela, sem a necessidade de definir manualmente os estilos de cada elemento em cada breakpoint. A inclusão desses arquivos CSS com as respectivas media queries no HTML é essencial para que o design responsivo funcione.
+
+AULA 16:
+
+Nessa sexta etapa do projeto, faremos a aplicação de um sistema de grid (grade) em HTML e CSS para exibir os destinos de forma responsiva, garantindo que o número de elementos por linha se adapte automaticamente a diferentes tamanhos de tela.
+
+O sistema de grid é baseado em um total de 12 colunas, um padrão comum em frameworks de front-end. O objetivo é definir quantas colunas cada destino deve ocupar em diferentes breakpoints:
+    - Telas Extra Grandes (col-lg-): 6 elementos por linha. Para isso, cada elemento ocupa 2 colunas: col-lg-2 (2 colunas * 6 elementos = 12 colunas).
+    - Telas Grandes (col-g-): 4 elementos por linha. Cada elemento ocupa 3 colunas: col-g-3 (3 colunas * 4 elementos = 12 colunas).
+    - Telas Médias (col-m-): 3 elementos por linha. Cada elemento ocupa 4 colunas: col-m-4 (4 colunas * 3 elementos = 12 colunas).
+    - Telas Pequenas (col-p-): 2 elementos por linha. Cada elemento ocupa 6 colunas: col-p-6 (6 colunas * 2 elementos = 12 colunas).
+    - Telas Extra Pequenas (col-ep-): 1 elemento por linha. O elemento ocupa todas as 12 colunas: col-ep-12.
+
+A estrutura é criada dentro do arquivo index.html, encapsulada em uma div principal para os destinos:
+
+    - div class="destinos": É o contêiner principal para todos os destinos. Esta classe é usada para fins de customização futura (como adicionar margens, bordas, etc.) a todos os elementos de destino de uma vez.
+    - Contêiner de Destino: Cada destino individual é inserido em uma div que recebe todas as classes de coluna responsivas, garantindo a adaptação do layout.
+    - Classes de Coluna: São as classes col-[breakpoint]-[número], que definem a largura da coluna para cada breakpoint específico. A combinação das classes aplicadas a cada item é:
+        - col-lg-2: Ocupa 2/12 da largura em telas Extra Grandes.
+        - col-g-3: Ocupa 3/12 da largura em telas Grandes.
+        - col-m-4: Ocupa 4/12 da largura em telas Médias.
+        - col-p-6: Ocupa 6/12 da largura em telas Pequenas.
+        - col-ep-12: Ocupa 12/12 (largura total) em telas Extra Pequenas.
+
+    - Imagens: Dentro de cada contêiner de destino, a tag <img> é usada para exibir a imagem, referenciada pelo atributo src.
+    - class="img-responsiva": Esta classe, definida no CSS padrão, é aplicada a todas as imagens para garantir que elas tenham width: 100%. Isso faz com que a imagem sempre ocupe toda a largura da coluna que lhe foi atribuída pelo sistema de grid, esticando-se ou encolhendo conforme a resolução da tela.
+
+O resultado é um conjunto de imagens que se reorganizam automaticamente, exibindo 6, 4, 3, 2 ou 1 destino por linha, dependendo da largura da tela do usuário.
+
+AULA 17:
+
+Os conceitos de Mobile First e Desktop First são filosofias de desenvolvimento para design responsivo, focadas em qual tipo de tela deve ser priorizada durante o processo de criação de um website.
+
+        Mobile First (Mobile Primeiro)
+O conceito de Mobile First enfatiza o desenvolvimento do site primeiramente para dispositivos móveis (smartphones) e, só depois, expandindo o design para telas maiores, como tablets e desktops.
+
+Comandos e Recursos Prioritários no Mobile First:
+    - Navegação: Deve ser pensada de forma simples e direta para o toque.
+    - Imagens: Deve-se ter cuidado com o tamanho dos arquivos de imagem para que não sejam muito pesados. Imagens grandes podem demorar a carregar em conexões móveis mais lentas, prejudicando a experiência do usuário.
+    - Fontes: O tamanho e o tipo da fonte devem ser otimizados para garantir uma boa leitura em telas pequenas.
+    - Cores: A definição das cores deve garantir um contraste claro e uma combinação visualmente agradável, dada a limitação de espaço.
+    - SVG (Scalable Vector Graphics): O uso de SVG é incentivado. SVG é uma técnica HTML/XML para desenhar gráficos (como retângulos, círculos e polígonos) que são escaláveis sem perda de qualidade, sendo leves e ideais para o ambiente móvel.
+    - Design Criterioso: O desenvolvimento exige um cuidado maior devido ao espaço limitado da tela e à potencial velocidade de internet mais lenta do usuário.
+
+Vantagem: Atualmente, a navegação via smartphones é superior à via desktops. Além disso, mecanismos de pesquisa (como o Google) priorizam sites que possuem uma boa versão mobile para ranqueamento, o que torna o Mobile First crucial para o SEO (Otimização para Mecanismos de Busca).
+
+        Desktop First (Desktop Primeiro)
+O conceito de Desktop First inverte a abordagem, onde o site é desenvolvido e otimizado primeiramente para telas de desktop (maiores) e, posteriormente, adaptado para telas menores.
+
+Características do Desktop First:
+    - Praticidade: É considerado mais prático por já se ter uma tela grande, facilitando a exibição e organização do conteúdo.
+    - Preocupação com Arquivos: A preocupação com o tamanho dos arquivos (como imagens) é menor, pois o usuário de desktop geralmente está conectado a uma internet de alta velocidade (cabo de rede ou Wi-Fi rápido).
+    - Desenvolvimento Rápido: Pode ser mais fácil e rápido começar com o desktop devido à familiaridade e ao espaço de tela abundante.
+
+Escolha da Arquitetura:
+
+A escolha entre Mobile First e Desktop First define qual experiência de tela receberá a maior prioridade e a base da arquitetura CSS (uso de media queries). A tendência atual favorece o Mobile First por razões de ranqueamento e por refletir o comportamento de navegação predominante dos usuários.

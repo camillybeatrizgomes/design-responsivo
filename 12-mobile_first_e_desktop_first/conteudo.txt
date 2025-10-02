@@ -1,0 +1,13 @@
+Texto utilizado na aula:
+
+    Mobile First
+- Foca em uma melhor navegação para usuários de smartphones
+- Toma cuidado para não ter imagens pesadas
+- Fontes (tamanho e tipo) que facilitem a leitura
+- Cores bem definidas
+- Utilização de SVG para criar ícones
+- Precisa ser mais criterioso ao desenvolver um projeto, devido a conexão com internet e a tela menor
+
+    Desktop First
+- Foca em uma melhor navegação para usuários desktop
+- Não precisa se preocupar tanto com o tamanho dos arquivos
